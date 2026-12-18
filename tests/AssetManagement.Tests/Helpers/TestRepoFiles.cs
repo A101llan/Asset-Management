@@ -1,8 +1,10 @@
+using System;
 using System.IO;
 using NUnit.Framework;
 
 namespace AssetManagement.Tests.Helpers
 {
+    [CLSCompliant(true)]
     public static class TestRepoFiles
     {
         public static string RepoFile(params string[] parts)
