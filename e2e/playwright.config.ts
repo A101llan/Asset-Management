@@ -32,7 +32,7 @@ export default defineConfig({
         command:
           'powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start-app.ps1 -Port ' +
           port,
-        url: `${baseURL}/nanosoft/Account/Login`,
+        url: baseURL + '/nanosoft/Account/Login',
         reuseExistingServer: false,
         timeout: 180_000,
         stdout: 'pipe',
